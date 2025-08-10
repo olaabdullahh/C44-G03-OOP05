@@ -1,0 +1,529 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\assignment3\\Day5OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\notification\\pushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\notification\\pushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\notification\\smsnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\notification\\smsnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\notification\\emailnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\notification\\emailnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\notification\\inotificationservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\notification\\inotificationservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\authentication\\basicauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\authentication\\basicauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\authentication\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\authentication\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\shape\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\shape\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\shape\\irectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\shape\\irectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\shape\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\shape\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\shape\\icircle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\shape\\icircle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\shape\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\shape\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\assignment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\assignment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface\\itype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface\\itype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple02\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple02\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple02\\imoveonground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple02\\imoveonground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple02\\imoveonair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple02\\imoveonair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple02\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple02\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple02\\vehciel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple02\\vehciel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple01\\iseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple01\\iseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple01\\typeb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple01\\typeb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface exmple01\\typea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface exmple01\\typea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\interface\\type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\interface\\type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\binding\\typee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\binding\\typee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\binding\\typec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\binding\\typec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\binding\\typed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\binding\\typed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\binding\\typea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\binding\\typea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\binding\\typeb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\binding\\typeb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|e:\\assignment3\\day5oop\\demo\\demo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2E3BD05A-CCFD-4A56-8465-90FA791CFDAD}|Demo\\Demo.csproj|solutionrelative:demo\\demo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|e:\\assignment3\\day5oop\\assignment\\assignment.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{1C8B67E1-4DF4-4279-9061-51CAECA7D797}|assignment\\assignment.csproj|solutionrelative:assignment\\assignment.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PushNotificationService.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\PushNotificationService.cs",
+              "RelativeDocumentMoniker": "assignment\\Notification\\PushNotificationService.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\PushNotificationService.cs",
+              "RelativeToolTip": "assignment\\Notification\\PushNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:01:46.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SmsNotificationService.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\SmsNotificationService.cs",
+              "RelativeDocumentMoniker": "assignment\\Notification\\SmsNotificationService.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\SmsNotificationService.cs",
+              "RelativeToolTip": "assignment\\Notification\\SmsNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:01:31.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailNotificationService.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\EmailNotificationService.cs",
+              "RelativeDocumentMoniker": "assignment\\Notification\\EmailNotificationService.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\EmailNotificationService.cs",
+              "RelativeToolTip": "assignment\\Notification\\EmailNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:00:02.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INotificationService .cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\INotificationService .cs",
+              "RelativeDocumentMoniker": "assignment\\Notification\\INotificationService .cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Notification\\INotificationService .cs",
+              "RelativeToolTip": "assignment\\Notification\\INotificationService .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:56:43.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BasicAuthenticationService.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Authentication\\BasicAuthenticationService.cs",
+              "RelativeDocumentMoniker": "assignment\\Authentication\\BasicAuthenticationService.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Authentication\\BasicAuthenticationService.cs",
+              "RelativeToolTip": "assignment\\Authentication\\BasicAuthenticationService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:22:14.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Program.cs",
+              "RelativeDocumentMoniker": "assignment\\Program.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Program.cs",
+              "RelativeToolTip": "assignment\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwEMAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:43:42.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Authentication\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "assignment\\Authentication\\IAuthenticationService.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Authentication\\IAuthenticationService.cs",
+              "RelativeToolTip": "assignment\\Authentication\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:20:03.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\Rectangle.cs",
+              "RelativeDocumentMoniker": "assignment\\Shape\\Rectangle.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\Rectangle.cs",
+              "RelativeToolTip": "assignment\\Shape\\Rectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:59:49.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\Circle.cs",
+              "RelativeDocumentMoniker": "assignment\\Shape\\Circle.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\Circle.cs",
+              "RelativeToolTip": "assignment\\Shape\\Circle.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:00:16.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRectangle.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\IRectangle.cs",
+              "RelativeDocumentMoniker": "assignment\\Shape\\IRectangle.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\IRectangle.cs",
+              "RelativeToolTip": "assignment\\Shape\\IRectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:44:00.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICircle.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\ICircle.cs",
+              "RelativeDocumentMoniker": "assignment\\Shape\\ICircle.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\ICircle.cs",
+              "RelativeToolTip": "assignment\\Shape\\ICircle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:43:49.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IShape.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\IShape.cs",
+              "RelativeDocumentMoniker": "assignment\\Shape\\IShape.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\Shape\\IShape.cs",
+              "RelativeToolTip": "assignment\\Shape\\IShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:42:33.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "assignment",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\assignment.csproj",
+              "RelativeDocumentMoniker": "assignment\\assignment.csproj",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\assignment.csproj",
+              "RelativeToolTip": "assignment\\assignment.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T11:42:09.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TypeB.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple01\\TypeB.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple01\\TypeB.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple01\\TypeB.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple01\\TypeB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:10:12.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TypeA.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple01\\TypeA.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple01\\TypeA.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple01\\TypeA.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple01\\TypeA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:05:13.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ISeries.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple01\\ISeries.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple01\\ISeries.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple01\\ISeries.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple01\\ISeries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:59:17.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Vehciel.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\Vehciel.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple02\\Vehciel.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\Vehciel.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple02\\Vehciel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:25:09.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TypeE.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeE.cs",
+              "RelativeDocumentMoniker": "Demo\\Binding\\TypeE.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeE.cs",
+              "RelativeToolTip": "Demo\\Binding\\TypeE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T06:00:02.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Program.cs",
+              "RelativeDocumentMoniker": "Demo\\Program.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Program.cs",
+              "RelativeToolTip": "Demo\\Program.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAYwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:52:36.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IType.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface\\IType.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface\\IType.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface\\IType.cs",
+              "RelativeToolTip": "Demo\\Interface\\IType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:16:38.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AirPlane.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\AirPlane.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple02\\AirPlane.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\AirPlane.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple02\\AirPlane.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T10:25:50.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IMoveOnGround.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\IMoveOnGround.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple02\\IMoveOnGround.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\IMoveOnGround.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple02\\IMoveOnGround.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:26:05.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IMoveOnAir.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\IMoveOnAir.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple02\\IMoveOnAir.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\IMoveOnAir.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple02\\IMoveOnAir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:27:59.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Car.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\Car.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface Exmple02\\Car.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface Exmple02\\Car.cs",
+              "RelativeToolTip": "Demo\\Interface Exmple02\\Car.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:28:53.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TypeD.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeD.cs",
+              "RelativeDocumentMoniker": "Demo\\Binding\\TypeD.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeD.cs",
+              "RelativeToolTip": "Demo\\Binding\\TypeD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:40:44.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TypeC.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeC.cs",
+              "RelativeDocumentMoniker": "Demo\\Binding\\TypeC.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeC.cs",
+              "RelativeToolTip": "Demo\\Binding\\TypeC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T04:51:51.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TypeB.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeB.cs",
+              "RelativeDocumentMoniker": "Demo\\Binding\\TypeB.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeB.cs",
+              "RelativeToolTip": "Demo\\Binding\\TypeB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T09:17:26.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TypeA.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeA.cs",
+              "RelativeDocumentMoniker": "Demo\\Binding\\TypeA.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Binding\\TypeA.cs",
+              "RelativeToolTip": "Demo\\Binding\\TypeA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T09:09:59.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Demo.csproj",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Demo.csproj",
+              "RelativeDocumentMoniker": "Demo\\Demo.csproj",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Demo.csproj",
+              "RelativeToolTip": "Demo\\Demo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T09:04:02.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Type.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\Demo\\Interface\\Type.cs",
+              "RelativeDocumentMoniker": "Demo\\Interface\\Type.cs",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\Demo\\Interface\\Type.cs",
+              "RelativeToolTip": "Demo\\Interface\\Type.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:28:10.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "assignment",
+              "DocumentMoniker": "E:\\assignment3\\Day5OOP\\assignment\\assignment.csproj",
+              "RelativeDocumentMoniker": "assignment\\assignment.csproj",
+              "ToolTip": "E:\\assignment3\\Day5OOP\\assignment\\assignment.csproj",
+              "RelativeToolTip": "assignment\\assignment.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T08:52:11.232Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
